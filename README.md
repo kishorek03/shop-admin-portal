@@ -7,7 +7,6 @@ A beginner-friendly Flutter frontend for managing a shop backend via REST APIs. 
 ## Table of Contents
 - What you’ll build
 - Tech stack
-- Screenshots (placeholder)
 - Project structure
 - Clean architecture overview
 - State management
@@ -41,15 +40,6 @@ A beginner-friendly Flutter frontend for managing a shop backend via REST APIs. 
 
 ---
 
-## Screenshots (placeholder)
-You can add screenshots here later:
-- Dashboard
-- Sales list
-- Orders with items
-- Expenses list
-- Users list
-
----
 
 ## Project structure
 ```
